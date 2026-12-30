@@ -27,3 +27,4 @@ For development, tools like VS Code with a live server extension or online envir
 *Select inspect goto console 
 
 	*It is uses to write js code and run it. Running the js in console is temporary method.
+
