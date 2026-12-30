@@ -21,4 +21,7 @@ These updates have played a crucial role in improving and standardizing JavaScri
 
 JavaScript can be run directly in a browser's developer console, embedded in an HTML page using a <script> tag, or executed on the server with Node.js. 
 For development, tools like VS Code with a live server extension or online environments like CodePen and JSFiddle make it easy to write and run JavaScript immediately.
-
+ 
+*Open Browser click on right click on opening window 
+*Select inspect goto console 
+	*It is uses to write js code and run it. Running the js in console is temporary method.
