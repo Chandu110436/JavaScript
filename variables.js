@@ -11,20 +11,3 @@ y=undefined; //Undefind value
 console.log(y); //output undefined
 fullname=20;
 console.log(fullname); 
-{
-    let a=10;
-
-console.log(a)
-}
-let a=20;
-console.log(a)
-a=30;
-console.log(a)
-age=20;
- 
-const student ={
-    fullName:"chandu",
-    age:20,
-};
-e = Symbol("Hello");
-console.log(e)
